@@ -1,8 +1,8 @@
 Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
 - enable
 - configure terminal
-- > = User
-- # = Priviliged
+- (>) = User
+- (#) = Priviliged
 - (config)# = global configuration
 - (config-if)# = interface configuration
 Commands to create VLANS on switch
