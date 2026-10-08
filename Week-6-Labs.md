@@ -1,5 +1,6 @@
 **Lab 6-1:**
   - setting NAT interfaces:
+
 On each router (once reached configure terminal):
   - `interface fastethernet 0/0`
   - `ip address <address> <mask>`
