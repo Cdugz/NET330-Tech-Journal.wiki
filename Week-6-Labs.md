@@ -9,6 +9,6 @@ interface serial 0/0/0
 ip address <address> <mask>
 no shutdown
 exit`
-On second router (serial config) only:
+- On second router (serial config) only:
 `clock rate 64000
 bandwidth 64`
