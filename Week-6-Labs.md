@@ -11,6 +11,6 @@ On each router (once reached configure terminal):
   - `no shutdown`
   - `exit`
 
-- On second router (serial config) only:
+On second router (serial config) only:
   - `clock rate 64000`
   - `bandwidth 64`
